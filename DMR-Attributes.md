@@ -57,11 +57,23 @@
 **Description:** The type "Fuel" needed to use the vehicle, this could return "Benzin", "Brint", "Diesel" or "El".  
 **Return type:** String  
 
-tow_bar
-fuel_consumption
-cylinders
+`tow_bar`  
+**Description:** If the vehicle has a tow bar.  
+**Return type:** Boolean  
+
+`fuel_consumption`  
+**Description:** The fuel consumption of the vehicle, the value can be km/L if the vehicle runs on Benzin or Diesel. If the vehicle is a Plug-In hybrid, then this and "electric_consumption" will return a value.  
+**Return type:** Float  
+
+`electricity_consumption`  
+**Description:** The electric consumption of the vehicle, the value can be Wh/km. If the vehicle is a Plug-In hybrid, then this and "fuel_consumption" will return a value.  
+**Return type:** Float  
+
+`cylinders`  
+**Description:** The amount of cylinders the vehicle has.  
+**Return type:** Integer  
+
 plugin_hybrid
-electricity_consumption
 electric_range
 battery_capacity
 body_type
