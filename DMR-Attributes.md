@@ -4,7 +4,6 @@
 **Description:** The make/manufacturer of the vehicle  
 **Return type:** String  
 
-
 `model`  
 **Description:** The vehicle model, if the vehicle were to be a Suzuki Swift, then the model would be "Swift"  
 **Return type:** String  
@@ -73,10 +72,31 @@
 **Description:** The amount of cylinders the vehicle has.  
 **Return type:** Integer  
 
-plugin_hybrid
-electric_range
-battery_capacity
-body_type
-vehicle_id
-doors
-particle_filter
+`plugin_hybrid`  
+**Description:** If the vehicle is a Plug-In hybrid.  
+**Return type:** Boolean  
+
+`electric_range`  
+**Description:** The electric range of the vehicle, value is in km.  
+**Return type:** Float  
+
+
+`battery_capacity`  
+**Description:** The battery capacity of the vehicle, value is in kWh.  
+**Return type:** Float  
+
+`particle_filter`  
+**Description:** If the vehicle has a particle filter.  
+**Return type:** Boolean  
+
+`doors`  
+**Description:** The amount of doors the vehicle has.  
+**Return type:** Integer  
+
+`vehicle_id`  
+**Description:** The vehicle ID in the DMR system, it is probably a randomly generated ID by DMR.  
+**Return type:** Integer  
+
+`body_type`  
+**Description:** The body type of the vehicle, it can be fx "Stationcar".  
+**Return type:** String  
