@@ -1,5 +1,3 @@
-# DMR() Object Attributes
-
 `make`  
 **Description:** The make/manufacturer of the vehicle  
 **Return type:** String  
