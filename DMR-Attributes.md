@@ -1,3 +1,5 @@
+**Some of these attributes may return None due to missing data on DMR**  
+
 `make`  
 **Description:** The make/manufacturer of the vehicle  
 **Return type:** String  
