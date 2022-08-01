@@ -1,4 +1,4 @@
-**Some of these attributes may return None due to missing data on DMR**  
+**Some of these attributes may return None due to missing data in the DMR. If a value returns None, it's the equivalent of being unknown.**  
 
 `make`  
 **Description:** The make/manufacturer of the vehicle  
