@@ -45,7 +45,7 @@
 **Return type:** String  
 
 `model_year`  
-**Description:** The modelyear of the vehicle.  
+**Description:** The model year of the vehicle.  
 **Return type:** String  
 
 `vehicle_weight`  
