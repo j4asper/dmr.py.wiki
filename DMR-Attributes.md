@@ -69,7 +69,7 @@
 **Return type:** Float  
 
 `cylinders`  
-**Description:** The amount of cylinders the vehicle has.  
+**Description:** The amount of cylinders the vehicle has. A return value of None doesn't necessarily mean that the vehicle has no cylinders.  
 **Return type:** Integer  
 
 `plugin_hybrid`  
