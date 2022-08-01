@@ -29,7 +29,7 @@
 **Return type:** Datetime  
 
 `registration_number`  
-**Description:** The vehicles licens plate.  
+**Description:** The vehicles license plate.  
 **Return type:** String  
 
 `first_registration`  
